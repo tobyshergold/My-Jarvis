@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@14 . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
+      "Bash(npx create-next-app@14 . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(sudo chmod *)",
+      "Read(//Users/tobyshergold/.npm/_cacache/content-v2/sha512/41/**)",
+      "Bash(npm cache *)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
